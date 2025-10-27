@@ -1,0 +1,16 @@
+post_id,username,content,total_likes,total_comments,engagement_score,rank_position
+1,kash_44,"Learning SQL joins today!",4,3,10.0,1
+15,sanjay,"Festival season is here! ❤️",6,2,10.0,1
+8,tanya_sharma,"Trying Canva for video editing.",5,2,9.0,3
+9,vijay007,"Best Gujarati thali I ever had!",5,2,9.0,3
+12,rhea_music,"Excited about AI tools.",5,2,9.0,3
+3,amit_tech,"Python scripts making life easy!",4,2,8.0,6
+7,manish_22,"My new coding playlist rocks!",4,2,8.0,6
+10,sonali_kr,"New tech stack at work is interesting.",4,2,8.0,6
+11,nikhil_s,"Morning yoga keeps me sane.",4,2,8.0,6
+14,pallavi_d,"Finally built my portfolio site!",4,2,8.0,6
+2,priya_k,"Weekend vibes at Goa!",3,2,7.0,11
+5,rahul.dev,"Debugging until midnight again!",3,2,7.0,11
+13,deep_coder,"Coffee + SQL = Productivity.",3,2,7.0,11
+4,neha_writes,"Books are my best friends.",2,2,6.0,14
+6,ananya,"Aloe + honey mask did wonders on my hair!",3,1,5.0,15
